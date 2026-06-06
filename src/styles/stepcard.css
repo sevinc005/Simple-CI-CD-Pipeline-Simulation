@@ -1,0 +1,43 @@
+.steps-section {
+  background-color: #1f2937;
+  border-radius: 1rem;
+  border: 1px solid #374151;
+  padding: 2rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+@media (min-width: 768px) {
+  .steps-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+.step-card {
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  border: 1px solid #1f2937;
+  background-color: #111827;
+  opacity: 0.5;
+  transition: all 0.3s ease;
+}
+.step-card.active {
+  background-color: rgba(30, 27, 75, 0.6);
+  border-color: #6366f1;
+  opacity: 1;
+  transform: scale(1.05);
+  box-shadow: 0 20px 25px -5px rgba(99, 102, 241, 0.2);
+}
+.step-card.passed {
+  background-color: rgba(20, 83, 45, 0.4);
+  border-color: #16a34a;
+  opacity: 1;
+}
+.step-card.failed {
+  background-color: rgba(127, 29, 29, 0.4);
+  border-color: #ef4444;
+  opacity: 1;
+  box-shadow: 0 10px 15px -3px rgba(239, 68, 68, 0.2);
+}
